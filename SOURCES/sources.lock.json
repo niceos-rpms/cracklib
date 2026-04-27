@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 5,
+    "total": 5
+  },
+  "items": [
+    {
+      "dst_name": "cracklib-2.10.3.tar.xz",
+      "gost12": "b316d88725239959769c915c9bd1aad8b17e0467d93afccfdabd6f5dc30908fc",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "cracklib-2.10.3.tar.xz",
+      "remote_url": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-2.10.3.tar.xz",
+      "sha256": "1d1b83676b5673051b9373e1ca0db81c1fa88faf9a195a3c1af984fd9c250d66",
+      "size": 466704,
+      "token": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-2.10.3.tar.xz",
+      "wanted": "cracklib-2.10.3.tar.xz"
+    },
+    {
+      "dst_name": "cracklib-words-2.10.3.xz",
+      "gost12": "4dd258949dba44b0e74fcd6fa118caeb2c399c8dc2ec5743f1f9b52fc201fb43",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "cracklib-words-2.10.3.xz",
+      "remote_url": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-words-2.10.3.xz",
+      "sha256": "b3d1e0e0ae9bc7ffed65c0042d7c68bdb903368aa6b918f94572453c6ea874dc",
+      "size": 4157220,
+      "token": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-words-2.10.3.xz",
+      "wanted": "cracklib-words-2.10.3.xz"
+    },
+    {
+      "dst_name": "pw_dict.hwm",
+      "gost12": "8c298631df98468154ecbe00c76033052ab3bd52833796d8fc95f784f046f694",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "pw_dict.hwm",
+      "remote_url": null,
+      "sha256": "b0f8f63e1646cc01981e291a2b1bbb064bb085d54a46afc690d3dd724a75e408",
+      "size": 1024,
+      "token": "pw_dict.hwm",
+      "wanted": "pw_dict.hwm"
+    },
+    {
+      "dst_name": "pw_dict.pwd",
+      "gost12": "ef74ae3c6f7766f023f17687447cc183753a0da3c5ff2a24d56a13fe59099704",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "pw_dict.pwd",
+      "remote_url": null,
+      "sha256": "69f1088e16999e8cc2553f0d100056ad49d631063f6af248a1141f88e0ab3d75",
+      "size": 8816023,
+      "token": "pw_dict.pwd",
+      "wanted": "pw_dict.pwd"
+    },
+    {
+      "dst_name": "pw_dict.pwi",
+      "gost12": "243d72fe3702ca44efe8f0f3f4dc6cbbc49a5757cfd76e2e0a3bc40199ae4aa6",
+      "index": 4,
+      "kind": "Source",
+      "pool_path": "pw_dict.pwi",
+      "remote_url": null,
+      "sha256": "811849c51a5df79c5db4892bafb871a7a639c10a9acdccf172519e2fe9dcc970",
+      "size": 479248,
+      "token": "pw_dict.pwi",
+      "wanted": "pw_dict.pwi"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "cracklib",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.10.3-1",
+    "name": "cracklib",
+    "release": "1",
+    "version": "2.10.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "cracklib.spec",
+    "gost12": "b21039974e6a4d246fee974885ad6c184d07d6ee49f6536243c836a5ac84a57c",
+    "preprocessed_sha256": "e74dcd6a89d086d8b5532ae4cf2a71256051758f51f8d76724413a3272f1d648",
+    "sha256": "1054b78ad98950a7226830f0e08364f36ee447d886a79a7399351f94384990e1"
+  }
+}

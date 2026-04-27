@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cracklib/cracklib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "cracklib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cracklib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1054b78ad98950a7226830f0e08364f36ee447d886a79a7399351f94384990e1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8a43d51b5169ed6a5e85b3c53176749ce3ae48b95e0543eb58c3b0a281748df3"
+        }
+      ],
+      "purl": "pkg:rpm/cracklib@2.10.3-1",
+      "type": "library",
+      "version": "2.10.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1d1b83676b5673051b9373e1ca0db81c1fa88faf9a195a3c1af984fd9c250d66"
+        }
+      ],
+      "name": "cracklib-2.10.3.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-2.10.3.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cracklib-2.10.3.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b3d1e0e0ae9bc7ffed65c0042d7c68bdb903368aa6b918f94572453c6ea874dc"
+        }
+      ],
+      "name": "cracklib-words-2.10.3.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/cracklib/cracklib/releases/download/v2.10.3/cracklib-words-2.10.3.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "cracklib-words-2.10.3.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b0f8f63e1646cc01981e291a2b1bbb064bb085d54a46afc690d3dd724a75e408"
+        }
+      ],
+      "name": "pw_dict.hwm",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "pw_dict.hwm"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pw_dict.hwm"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "69f1088e16999e8cc2553f0d100056ad49d631063f6af248a1141f88e0ab3d75"
+        }
+      ],
+      "name": "pw_dict.pwd",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "pw_dict.pwd"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pw_dict.pwd"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "811849c51a5df79c5db4892bafb871a7a639c10a9acdccf172519e2fe9dcc970"
+        }
+      ],
+      "name": "pw_dict.pwi",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "pw_dict.pwi"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pw_dict.pwi"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/cracklib/cracklib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "cracklib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "cracklib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.10.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1054b78ad98950a7226830f0e08364f36ee447d886a79a7399351f94384990e1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8a43d51b5169ed6a5e85b3c53176749ce3ae48b95e0543eb58c3b0a281748df3"
+        }
+      ],
+      "purl": "pkg:rpm/cracklib@2.10.3-1",
+      "type": "library",
+      "version": "2.10.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
